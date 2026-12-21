@@ -1,11 +1,11 @@
-id = "finx_client"
-name = "Dass Finx Client"
-version = "1.2.0"
-description = "M: Shader an/aus, doppelt M: Shader-Liste. X: Schnellmenü mit 4 frei belegbaren Plätzen (u.a. Auto-Werkzeug)."
+id = "switcher"
+name = "Switcher"
+version = "1.0.0"
+description = "Wählt beim Abbauen automatisch das beste Werkzeug aus der Hotbar. Taste J oder /switcher schaltet ein und aus."
 authors = ["David"]
 api = "0.1"
 side = "client"
-capabilities = ["game-read", "hud", "ui", "input", "render", "storage"]
-experimental = ["ui", "input", "render"]
+capabilities = ["game-read", "hud", "input", "storage"]
+experimental = ["input"]
 minecraft = "26.3"
 license = "Mod Test3 License V1.0"
